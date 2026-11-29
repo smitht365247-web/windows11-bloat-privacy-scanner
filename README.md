@@ -1,5 +1,9 @@
 # Windows 11 Bloat, Telemetry & Privacy Scanner (Portable)
 
+> **Prefer a 1-click `.zip` with verified SHA-256 checksums?**
+> Download the free portable launcher package (`$0+`) on [Gumroad](https://smitht365.gumroad.com/l/fydryu?utm_source=github&utm_medium=readme&utm_campaign=bloat_privacy) — includes `.bat` launcher, offline README, and SHA-256 verification.
+> Need reversible telemetry hardening with verified `.reg` backups and 1-click rollback, or all 6 Pro Windows 11 toolkits? Use code **`GITHUB20`** at checkout for **20% off** the [Complete 6-in-1 PowerShell Suite](https://smitht365.gumroad.com/l/pkbvs?utm_source=github&utm_medium=readme&utm_campaign=bloat_privacy) (`$49` -> `$39.20`).
+
 **Free, 100% offline, zero-install Windows 10/11 PowerShell utility** that audits DiagTrack telemetry, advertising ID, startup clutter, and preinstalled apps in under 10 seconds - 100% read-only with zero system changes.
 
 - **Verified Release ZIP (Gumroad `$0+`):** https://smitht365.gumroad.com/l/fydryu
