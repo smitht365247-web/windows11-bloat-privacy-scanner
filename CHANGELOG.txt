@@ -1,3 +1,10 @@
+v1.2 (r3) (2026-11-28) - hardening pass
+- Preinstalled-app check no longer counts work Teams (MSTeams) or the Xbox
+  components that games and Microsoft Store sign-in need. It still flags
+  Teams (personal), the Xbox app and the other consumer extras.
+- Falls back to Documents\Privacy-Scan if the report folder can't be
+  written to.
+
 v1.2 (2026-11-25)
 - Fixed the launcher so quoted custom output paths and paths ending in a
   trailing backslash are sanitized correctly (no parenthesized % expansion).

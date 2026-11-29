@@ -1,5 +1,5 @@
 ========================================================================
-  Windows 11 Bloat, Telemetry & Privacy Scanner (v1.2)
+  Windows 11 Bloat, Telemetry & Privacy Scanner (v1.2 r3)
 ========================================================================
 
 Just unzip this folder and double-click RUN_SCANNER.bat - 100% read-only,

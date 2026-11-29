@@ -1,12 +1,12 @@
 @echo off
 setlocal DisableDelayedExpansion
 cd /d "%~dp0"
-title Windows 11 Bloat, Telemetry ^& Privacy Scanner (v1.2)
+title Windows 11 Bloat, Telemetry ^& Privacy Scanner (v1.2 r3)
 
 :START
 cls
 echo ====================================================================
-echo   WINDOWS 11 BLOAT, TELEMETRY ^& PRIVACY SCANNER (v1.2)
+echo   WINDOWS 11 BLOAT, TELEMETRY ^& PRIVACY SCANNER (v1.2 r3)
 echo   (Portable Windows Toolkit ^| Read-Only Audit ^| No Coding Required)
 echo ====================================================================
 echo.
